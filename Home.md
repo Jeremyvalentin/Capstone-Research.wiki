@@ -5,10 +5,10 @@ using System;
 using System.IO;
 
 //variables artifacts of execution
-//string PrefetchPath = @"C:\Windows\Prefetch";
-//string LNKPath1 = @"C:\ProgramData\Microsoft\Windows\Start Menu";
-//string LNKPath2 = @"C:\Users\creep\AppData\Roaming\Microsoft\Windows\Start Menu";
-//string SRUMPath = @"C:\Windows\System32\sru";
+string PrefetchPath = @"C:\Windows\Prefetch";
+string LNKPath1 = @"C:\ProgramData\Microsoft\Windows\Start Menu";
+string LNKPath2 = @"C:\Users\creep\AppData\Roaming\Microsoft\Windows\Start Menu";
+string SRUMPath = @"C:\Windows\System32\sru";
 
 Console.WriteLine("Please Enter a Volume to search: ");
 string Volume = Console.ReadLine();
